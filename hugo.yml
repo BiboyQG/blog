@@ -12,13 +12,13 @@ params:
   homeInfoParams:
     Title: "👋 Welcome to Banghao's Blog"
     Content: >
-      Hi! This is Banghao Chi, an M.S. CS student at the [Siebel School of Computing and Data Science](https://siebelschool.illinois.edu/), part of the [Grainger College of Engineering](https://grainger.illinois.edu/) at [University of Illinois at Urbana-Champaign](https://illinois.edu/), advised by Prof. [Minjia Zhang](https://minjiazhang.github.io/).
+      Hi! This is Banghao Chi, an M.S. in CS student at the [Siebel School of Computing and Data Science](https://siebelschool.illinois.edu/), part of the [Grainger College of Engineering](https://grainger.illinois.edu/) at the [University of Illinois Urbana-Champaign](https://illinois.edu/), advised by Prof. [Minjia Zhang](https://minjiazhang.github.io/).
 
-      - · I'm documenting my learning notes in this blog 😄
+      - · I document my research deep dives, system notes, and engineering logs here 😄
 
-      - · This is a space where I will mostly be sharing about **Computer Vision** & **NLP** 🙂
+      - · My research focuses on **Self-Improving AI Harnesses & Systems**, **LLM Agents & Agentic RL**, and **LLM Serving / Inference Optimization** 🙂
 
-      - · I also work on Fullstack development with **React**, **Golang and SpringBoot** (*^▽^*)
+      - · I also build open-source AI agent & systems tooling in **Python**, **C++**, and **Go** (e.g., [WeChat-MCP](https://github.com/BiboyQG/WeChat-MCP), [Spreadsheet-RL](https://github.com/Spreadsheet-RL/Spreadsheet-RL)) (*^▽^*)
 
   socialIcons:
     - name: Github
@@ -50,5 +50,5 @@ menu:
       weight: 30
     - identifier: homepage
       name: Home Page
-      url: "https://biboyqg.github.io/"
+      url: "https://banghaochi.com/"
       weight: 40
