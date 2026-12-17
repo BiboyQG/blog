@@ -3,10 +3,10 @@ title = 'Spreadsheet-RL: Training Spreadsheet Agents with Real Excel and Reinfor
 date = 2026-06-06T03:59:00-05:00
 draft = false
 categories = ['Research']
-tags = ['LLM', 'Agent', 'Reinforcement Learning', 'Spreadsheet', 'Excel']
+tags = ['LLM', 'Agent', 'Reinforcement Learning', 'Spreadsheet', 'Excel', 'ICLR 2027']
 +++
 
-[Paper](https://arxiv.org/abs/2605.22642) / [Project page](https://spreadsheet-rl.github.io/) / [Code](https://github.com/Spreadsheet-RL/Spreadsheet-RL) / [Dataset](https://huggingface.co/datasets/Spreadsheet-RL/Spreadsheet-RL) / [Model](https://huggingface.co/Spreadsheet-RL/Spreadsheet-RL-4B)
+**Accepted at ICLR 2027 (Poster)** · [Paper](https://arxiv.org/abs/2605.22642) / [Project page](https://spreadsheet-rl.github.io/) / [Code](https://github.com/Spreadsheet-RL/Spreadsheet-RL) / [Dataset](https://huggingface.co/datasets/Spreadsheet-RL/Spreadsheet-RL) / [Model (4B)](https://huggingface.co/Spreadsheet-RL/Spreadsheet-RL-4B) / [Model (8B)](https://huggingface.co/Spreadsheet-RL/Spreadsheet-RL-8B)
 
 Spreadsheet software is one of the most ordinary, durable, and quietly difficult interfaces in computing. A spreadsheet can be a small personal budget, a messy monthly close workbook, an investment-banking model, a sales report, a supply-chain planning sheet, or a hand-built database that has survived for years because it works just well enough. That makes spreadsheets a natural target for AI agents: many people would like to say what they want, let the system edit the workbook, and receive a correct final file.
 
