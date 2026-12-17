@@ -13,8 +13,8 @@
       <link>https://biboyqg.github.io/blog/blog/spreadsheet-rl/</link>
       <pubDate>Sat, 06 Jun 2026 03:59:00 -0500</pubDate>
       <guid>https://biboyqg.github.io/blog/blog/spreadsheet-rl/</guid>
-      <description>Paper / Project page / Code / Dataset / Model
-Spreadsheet software is one of the most ordinary, durable, and quietly difficult interfaces in computing. A spreadsheet can be a small personal budget, a messy monthly close workbook, an investment-banking model, a sales report, a supply-chain planning sheet, or a hand-built database that has survived for years because it works just well enough. That makes spreadsheets a natural target for AI agents: many people would like to say what they want, let the system edit the workbook, and receive a correct final file.</description>
+      <description>Accepted at ICLR 2027 (Poster) · Paper / Project page / Code / Dataset / Model (4B) / Model (8B)
+Spreadsheet software is one of the most ordinary, durable, and quietly difficult interfaces in computing. A spreadsheet can be a small personal budget, a messy monthly close workbook, an investment-banking model, a sales report, a supply-chain planning sheet, or a hand-built database that has survived for years because it works just well enough.</description>
     </item>
     <item>
       <title>LLMarking: Adaptive Automatic Short-Answer Grading Using Large Language Models</title>
